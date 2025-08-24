@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins',sans-serif; /* police tae gae text*/
+}
+
+body{
+    height: 100vh; /* 1vh = 1% of viewport height sma 100% of viewport height*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column; /* باش العناصر يجو وحد تحت وحد */
+    background: linear-gradient(135deg, #d72631, #f46036, #2e294e, #1b998b);
+}
+
+.container{
+    position: relative;
+    max-width: 460px;
+    width:100%;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    padding: 30px;
+    margin:20px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.5); /*0.5 tae opacity*/
+}
+
+.container .input-box{
+    position: relative;
+}
+
+.container .input-box .show-hide{
+    position : absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);   /* to raise l eye icon chwya*/
+    color: #a6a6a6;
+    padding: 5px;
+    cursor: pointer;        /* bch nbdlo men  curseur l pointer*/
+}
+
+.container .input-box input{
+   height:60px;
+   width:100%;
+   border: 2px solid #d3d3d3 ;
+   border-radius: 4px;
+   font-size: 1.15rem;  /*1rem = 16px*/
+   font-weight: 500;
+   color: #efefef;
+   outline: none ; /*nna7i biha l outline (border) ki nkliki ela l input*/
+   padding: 0 50px 0 16px;
+   background-color: transparent;
+}
+
+input::placeholder{
+    color: #efefef;
+}
+
+.container .indicator{
+    display: none;   /* mor ma tktb password ybeat msg ytbdl ela hsab l strength tae lpassword*/
+}
+
+.container .indicator.active {
+    display: block;
+    margin-top: 14px;
+}
+
+.container .icon-text{
+    display: flex;
+    align-items: center;
+}
+
+.icon-text .error-icon{
+ margin-right: 8px;
+}
+
+.icon-text .text {
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 1px;  /* tae l alerting message*/
+}
+
+
+/*   (message tae lbackend) */
+
+.users-counter{
+    margin-top: 20px;
+    max-width: 460px;
+    width: 100%;
+    padding: 12px 18px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 6px;
+    text-align: center;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.3);
+}
+
+.users-counter #usersCount{
+    color: #ffd700;       
+    font-weight: 700;
+    padding-left: 4px;
+}
+
+
+
+
+
+
+
